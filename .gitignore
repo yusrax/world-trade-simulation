@@ -1,0 +1,20 @@
+# Visual Studio cache and build files
+.vs/
+ipch/
+*.ipch
+*.sdf
+*.opensdf
+*.pdb
+*.obj
+*.exe
+*.ilk
+*.tlog
+*.log
+*.cachefile
+
+# Build directories
+x64/
+Debug/
+Release/
+build/
+bin/
